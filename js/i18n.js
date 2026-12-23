@@ -8,7 +8,7 @@ const dict = {
     'app.name': 'Snail Story',
     'app.tagline': 'Sköt om en snigel i verklig tid. Den gör nästan ingenting, och den lever i tre år.',
     'app.by': 'En <a href="https://knackpot.se" target="_blank" rel="noopener">Knackpot</a>-produkt',
-    'app.hub': 'Fler snigelspel på snails.se',
+    'app.hub': 'Fler snigelspel på snails.se', 'app.privacy': 'Integritet',
 
     // ---------- first run ----------
     'start.title': 'Ett ägg',
@@ -376,7 +376,7 @@ const dict = {
     'app.name': 'Snail Story',
     'app.tagline': 'Look after a snail in real time. It does almost nothing, and it lives for three years.',
     'app.by': 'A <a href="https://knackpot.se" target="_blank" rel="noopener">Knackpot</a> product',
-    'app.hub': 'More snail games at snails.se',
+    'app.hub': 'More snail games at snails.se', 'app.privacy': 'Privacy',
 
     'start.title': 'An egg',
     'start.text': 'There is a snail egg in the pot. Give it a name and we will take it from there. The snail will live for three years, in real time, and it cannot die of being forgotten.',
